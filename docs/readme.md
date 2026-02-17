@@ -43,6 +43,7 @@ docs/
 
 1.  **New to the Project?**
     *   Start with **[Architecture Overview](architecture/overview.md)** to understand the big picture.
+    *   Read **[Setup Guide](setup.md)** to get the project running locally.
     *   Check the **[Glossary](glossary.md)** for domain-specific jargon.
 
 2.  **Developing a Feature?**
